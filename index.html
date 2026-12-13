@@ -90,24 +90,29 @@
 <div class="wrap">
   <div class="doc">
     <h1 class="ff">MazeLift プライバシーポリシー</h1>
-    <p class="updated">最終更新日: 2026年6月9日</p>
+    <p class="updated">最終更新日: 2026年12月13日</p>
 
     <h2>1. はじめに</h2>
-    <p>MazeLift（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本ポリシーでは、本アプリが収集する情報とその利用方法について説明します。</p>
+    <p>MazeLift（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本ポリシーでは、本アプリが収集する情報とその利用方法について説明します。本ポリシーは iPhone / iPad 版と、ブラウザ版（https://plexel-lab.github.io/mazelift/play/）の両方に適用されます。</p>
 
     <h2>2. 収集する情報</h2>
     <p>本アプリは以下の情報を収集する場合があります。</p>
     <ul>
-    <li><strong>端末識別子</strong>: ランキング機能のために匿名の端末IDを生成・保存します。これは個人を特定するものではありません。</li>
+    <li><strong>匿名のユーザーID</strong>: ランキングや進行の保存のために、匿名のIDを自動で発行します。これだけで個人を特定することはできません。</li>
     <li><strong>プレイヤー名</strong>: ランキング表示のためにユーザーが任意で設定する名前です。</li>
-    <li><strong>ゲームデータ</strong>: プレイ進行状況、スコア、統計情報を端末内に保存します。</li>
-    <li><strong>広告関連情報</strong>: 第三者広告サービス（Google AdMob）がパーソナライズ広告のために情報を収集する場合があります。</li>
+    <li><strong>ゲームデータ</strong>: 進んだステージ、各ステージの記録、統計、ヒント・リセットチケットの枚数、獲得したバッジ、ログインボーナスやデイリーチャレンジの日付などです。端末内に保存するほか、別の端末やブラウザ版で続きから遊べるよう、クラウドサーバーにも保存します。</li>
+    <li><strong>スコア</strong>: ランキング（デイリー・週間・月間）のためのスコア、タイム、手数などです。</li>
+    <li><strong>Apple / Google アカウントの連携情報</strong>: ユーザーが連携を選んだ場合のみ、認証のためにアカウントの識別子とメールアドレス（Apple の「メールを非公開」を選んだ場合は中継用のアドレス）が認証サービスに保存されます。メールアドレスを表示したり、連絡に使ったりすることはありません。</li>
+    <li><strong>クラフトモードの投稿</strong>: ユーザーが投稿した迷路とプレイヤー名です。他のプレイヤーに公開されます。</li>
+    <li><strong>フレンド招待</strong>: 招待コードと、招待の成立記録です。</li>
+    <li><strong>広告関連情報</strong>（iPhone / iPad 版のみ）: 第三者広告サービス（Google AdMob）がパーソナライズ広告のために情報を収集する場合があります。ブラウザ版には広告はありません。</li>
     </ul>
 
     <h2>3. 情報の利用目的</h2>
     <ul>
     <li>ランキング機能の提供</li>
-    <li>ゲーム進行の保存・復元</li>
+    <li>ゲーム進行の保存・復元（機種変更や別の端末・ブラウザ版への引き継ぎを含む）</li>
+    <li>クラフトモード・フレンド招待の提供</li>
     <li>広告の表示</li>
     <li>アプリの改善</li>
     </ul>
@@ -115,43 +120,51 @@
     <h2>4. 第三者への提供</h2>
     <p>本アプリは、以下の場合を除き、ユーザーの情報を第三者に提供しません。</p>
     <ul>
-    <li>ランキングサービス（Supabase）: 匿名の端末ID、プレイヤー名、スコアデータ</li>
+    <li>クラウドサーバー（Supabase）: 上記 2. のうち広告関連情報を除く情報（ランキング・進行の保存・アカウント連携・クラフト・招待のため）</li>
     <li>広告サービス（Google AdMob）: 広告表示に必要な情報</li>
     </ul>
 
     <h2>5. データの保存</h2>
-    <p>ゲームデータは主に端末内（SharedPreferences）に保存されます。ランキングデータはクラウドサーバー（Supabase）に送信・保存されます。</p>
+    <p>ゲームデータは端末内（ブラウザ版ではブラウザ内）に保存され、あわせてクラウドサーバー（Supabase）にも保存されます。ランキング・クラフト・招待のデータはクラウドサーバーに保存されます。</p>
 
-    <h2>6. お子様のプライバシー</h2>
+    <h2>6. データの削除</h2>
+    <p>アプリの「設定 → アカウント → アカウントを削除」から、アカウントとクラウドサーバー上のデータ（ランキング、デイリーの記録、保存した進行、クラフトの投稿と「いいね」、招待の記録、Apple / Google の連携を含む）をすべて削除できます。ログインしていなくても削除できます。</p>
+
+    <h2>7. お子様のプライバシー</h2>
     <p>本アプリは13歳未満のお子様から意図的に個人情報を収集しません。</p>
 
-    <h2>7. ポリシーの変更</h2>
+    <h2>8. ポリシーの変更</h2>
     <p>本ポリシーは予告なく変更される場合があります。重要な変更がある場合はアプリ内で通知します。</p>
 
-    <h2>8. お問い合わせ</h2>
+    <h2>9. お問い合わせ</h2>
     <p>プライバシーに関するお問い合わせは下記までご連絡ください。</p>
     <p>Email: <a href="mailto:s.hiro.dev2026@gmail.com">s.hiro.dev2026@gmail.com</a></p>
 
     <hr>
 
     <h1 class="ff">Privacy Policy (English)</h1>
-    <p class="updated">Last updated: June 9, 2026</p>
+    <p class="updated">Last updated: December 13, 2026</p>
 
     <h2>1. Introduction</h2>
-    <p>MazeLift ("the App") respects your privacy and is committed to protecting your personal information. This policy describes what information we collect and how we use it.</p>
+    <p>MazeLift ("the App") respects your privacy and is committed to protecting your personal information. This policy describes what information we collect and how we use it. It applies to both the iPhone / iPad app and the browser version (https://plexel-lab.github.io/mazelift/play/).</p>
 
     <h2>2. Information We Collect</h2>
     <ul>
-    <li><strong>Device Identifier</strong>: We generate and store an anonymous device ID for the ranking system. This does not personally identify you.</li>
+    <li><strong>Anonymous User ID</strong>: An anonymous ID is issued automatically for leaderboards and saving progress. It does not identify you by itself.</li>
     <li><strong>Player Name</strong>: An optional name you set for leaderboard display.</li>
-    <li><strong>Game Data</strong>: Progress, scores, and statistics stored locally on your device.</li>
-    <li><strong>Advertising Data</strong>: Third-party advertising services (Google AdMob) may collect information for personalized ads.</li>
+    <li><strong>Game Data</strong>: Stages reached, per-stage records, statistics, Hint / Reset Ticket counts, badges earned, and login bonus / daily challenge dates. Stored on your device and also on our cloud server so you can continue on another device or in the browser version.</li>
+    <li><strong>Scores</strong>: Scores, times, and move counts for the daily, weekly, and monthly leaderboards.</li>
+    <li><strong>Apple / Google Account Link</strong>: Only if you choose to link, the account identifier and email address (or Apple's private relay address if you chose "Hide My Email") are stored by the authentication service. We never display your email address or use it to contact you.</li>
+    <li><strong>Craft Mode Posts</strong>: Mazes you publish and your player name. These are visible to other players.</li>
+    <li><strong>Friend Invites</strong>: Your invite code and records of completed invites.</li>
+    <li><strong>Advertising Data</strong> (iPhone / iPad app only): Third-party advertising services (Google AdMob) may collect information for personalized ads. The browser version has no ads.</li>
     </ul>
 
     <h2>3. How We Use Information</h2>
     <ul>
     <li>Providing ranking/leaderboard features</li>
-    <li>Saving and restoring game progress</li>
+    <li>Saving and restoring game progress (including moving to a new device or the browser version)</li>
+    <li>Providing Craft Mode and friend invites</li>
     <li>Displaying advertisements</li>
     <li>Improving the App</li>
     </ul>
@@ -159,20 +172,23 @@
     <h2>4. Third-Party Sharing</h2>
     <p>We do not share your information with third parties except:</p>
     <ul>
-    <li>Ranking service (Supabase): anonymous device ID, player name, scores</li>
+    <li>Cloud server (Supabase): the information in section 2 except advertising data (for leaderboards, saving progress, account linking, Craft Mode, and invites)</li>
     <li>Advertising service (Google AdMob): information necessary for ad delivery</li>
     </ul>
 
     <h2>5. Data Storage</h2>
-    <p>Game data is stored primarily on your device. Ranking data is transmitted to and stored on cloud servers (Supabase).</p>
+    <p>Game data is stored on your device (in your browser for the browser version) and also on our cloud server (Supabase). Leaderboard, Craft Mode, and invite data are stored on the cloud server.</p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>6. Deleting Your Data</h2>
+    <p>You can delete your account and all data on the cloud server (leaderboard and daily records, saved progress, Craft Mode posts and likes, invite records, and Apple / Google links) from Settings &gt; Account &gt; Delete account. No sign-in is required.</p>
+
+    <h2>7. Children's Privacy</h2>
     <p>We do not knowingly collect personal information from children under 13.</p>
 
-    <h2>7. Changes to This Policy</h2>
+    <h2>8. Changes to This Policy</h2>
     <p>This policy may be updated without prior notice. Significant changes will be communicated through the App.</p>
 
-    <h2>8. Contact</h2>
+    <h2>9. Contact</h2>
     <p>For privacy inquiries, please contact: <a href="mailto:s.hiro.dev2026@gmail.com">s.hiro.dev2026@gmail.com</a></p>
   </div>
 
